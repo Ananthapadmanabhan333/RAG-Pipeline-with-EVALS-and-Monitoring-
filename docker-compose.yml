@@ -1,0 +1,43 @@
+version: '3.8'
+
+services:
+  qdrant:
+    image: qdrant/qdrant:latest
+    ports:
+      - "6333:6333"
+      - "6334:6334"
+    volumes:
+      - qdrant_data:/qdrant/storage
+    networks:
+      - aether_network
+
+  redis:
+    image: redis:alpine
+    ports:
+      - "6379:6379"
+    volumes:
+      - redis_data:/data
+    networks:
+      - aether_network
+
+  postgres:
+    image: postgres:15
+    environment:
+      POSTGRES_USER: aether
+      POSTGRES_PASSWORD: aether_password
+      POSTGRES_DB: aether_db
+    ports:
+      - "5432:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+    networks:
+      - aether_network
+
+volumes:
+  qdrant_data:
+  redis_data:
+  postgres_data:
+
+networks:
+  aether_network:
+    driver: bridge
