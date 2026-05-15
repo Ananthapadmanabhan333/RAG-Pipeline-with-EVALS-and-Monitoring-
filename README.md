@@ -1,13 +1,13 @@
-# AetherOS 🌌
+# Axiom Platform 🌌
 
 The Autonomous Enterprise RAG Operating System. 
 
 ## Vision
-AetherOS is designed to be the central nervous system of enterprise AI knowledge. It acts as an autonomous AI retrieval operator that dynamically self-optimizes, ingests multimodal assets across all enterprise silos, maintains an ever-evolving semantic memory, and orchestrates retrieval via specialized AI agents.
+Axiom Platform is designed to be the central nervous system of enterprise AI knowledge. It acts as an autonomous AI retrieval operator that dynamically self-optimizes, ingests multimodal assets across all enterprise silos, maintains an ever-evolving semantic memory, and orchestrates retrieval via specialized AI agents.
 
 ## Project Structure
-- `aether-frontend/`: Next.js 15 UI with cinematic visualizations and observability dashboard.
-- `aether-backend/`: FastAPI orchestration core powered by LangGraph.
+- `axiom-frontend/`: Next.js 15 UI with cinematic visualizations and observability dashboard.
+- `axiom-backend/`: FastAPI orchestration core powered by LangGraph.
 - `docker-compose.yml`: Local infrastructure deployment (Qdrant, Redis, PostgreSQL).
 
 ## Getting Started
@@ -19,14 +19,14 @@ docker-compose up -d
 
 2. **Run the Backend**
 ```bash
-cd aether-backend
+cd axiom-backend
 pip install -r requirements.txt
 python main.py
 ```
 
 3. **Run the Frontend**
 ```bash
-cd aether-frontend
+cd axiom-frontend
 npm run dev
 ```
 

@@ -3,7 +3,7 @@ from fastapi.middleware.cors import CORSMiddleware
 from api.routes import router
 
 app = FastAPI(
-    title="AetherOS API",
+    title="Axiom Platform API",
     description="Autonomous Enterprise RAG Operating System",
     version="1.0.0",
 )
@@ -20,7 +20,7 @@ app.include_router(router, prefix="/api/v1")
 
 @app.get("/")
 async def root():
-    return {"status": "AetherOS API is running", "version": "1.0.0"}
+    return {"status": "Axiom Platform API is running", "version": "1.0.0"}
 
 if __name__ == "__main__":
     import uvicorn

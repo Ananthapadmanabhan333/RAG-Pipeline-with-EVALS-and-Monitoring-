@@ -5,7 +5,7 @@ import { motion } from 'framer-motion';
 import { BrainCircuit, Activity, Database, ShieldAlert, Cpu, Network } from 'lucide-react';
 import axios from 'axios';
 
-export default function AetherDashboard() {
+export default function AxiomDashboard() {
   const [query, setQuery] = useState('');
   const [isProcessing, setIsProcessing] = useState(false);
   const [agentState, setAgentState] = useState<string | null>(null);
@@ -47,7 +47,7 @@ export default function AetherDashboard() {
       <header className="flex justify-between items-center mb-12">
         <div className="flex items-center gap-3">
           <BrainCircuit className="w-8 h-8 text-blue-500 glow-text" />
-          <h1 className="text-3xl font-bold tracking-widest glow-text">AetherOS</h1>
+          <h1 className="text-3xl font-bold tracking-widest glow-text">Axiom Platform</h1>
         </div>
         <div className="flex gap-4">
           <div className="glass-panel px-4 py-2 rounded-full flex items-center gap-2 text-sm text-green-400">

@@ -1,4 +1,4 @@
-# 🌌 AetherOS: The Autonomous Enterprise RAG Operating System
+# 🌌 Axiom Platform: The Autonomous Enterprise RAG Operating System
 
 **Version:** 1.0.0-rc1  
 **Classification:** STRICTLY CONFIDENTIAL // INTERNAL AI INFRASTRUCTURE  
@@ -7,13 +7,13 @@
 
 ## 1. Executive Summary
 
-AetherOS is a next-generation, AI-native Retrieval-Augmented Generation (RAG) Operating System designed to power mission-critical enterprise intelligence. It is not merely a pipeline or a chatbot; it is a distributed, observable, and autonomous semantic infrastructure platform. Functioning akin to OpenAI's internal retrieval stack combined with Palantir's knowledge graphs and Datadog's observability, AetherOS transforms vast, fragmented enterprise data into low-latency, explainable, and highly relevant context for AI applications. It features adaptive ingestion, multi-agent orchestration, continuous self-evaluation, and robust hallucination detection, wrapped in a cinematic, futuristic control center.
+Axiom Platform is a next-generation, AI-native Retrieval-Augmented Generation (RAG) Operating System designed to power mission-critical enterprise intelligence. It is not merely a pipeline or a chatbot; it is a distributed, observable, and autonomous semantic infrastructure platform. Functioning akin to OpenAI's internal retrieval stack combined with Palantir's knowledge graphs and Datadog's observability, Axiom Platform transforms vast, fragmented enterprise data into low-latency, explainable, and highly relevant context for AI applications. It features adaptive ingestion, multi-agent orchestration, continuous self-evaluation, and robust hallucination detection, wrapped in a cinematic, futuristic control center.
 
 ## 2. Product Vision
 
 **To be the central nervous system of enterprise AI knowledge.**
 
-AetherOS acts as an autonomous AI retrieval operator that dynamically self-optimizes. It ingests multimodal assets across all enterprise silos, maintains an ever-evolving semantic memory, and orchestrates retrieval via specialized AI agents. The vision is to eliminate the "black box" of RAG by providing extreme observability, explainability, and context confidence scoring for every single query, ensuring zero-hallucination, mission-critical AI reasoning.
+Axiom Platform acts as an autonomous AI retrieval operator that dynamically self-optimizes. It ingests multimodal assets across all enterprise silos, maintains an ever-evolving semantic memory, and orchestrates retrieval via specialized AI agents. The vision is to eliminate the "black box" of RAG by providing extreme observability, explainability, and context confidence scoring for every single query, ensuring zero-hallucination, mission-critical AI reasoning.
 
 ## 3. Enterprise RAG Architecture
 
@@ -131,15 +131,15 @@ Moving beyond fixed-size chunking to context-aware segmentation.
 ## 19. Folder Structure
 
 ```text
-aether-os/
-├── aether-frontend/           # Next.js 15 UI
+axiom-os/
+├── axiom-frontend/           # Next.js 15 UI
 │   ├── app/
 │   ├── components/
 │   │   ├── cinematic/         # Futuristic UI elements
 │   │   └── dashboard/         # Observability widgets
 │   ├── lib/
 │   └── public/
-├── aether-backend/            # FastAPI Core
+├── axiom-backend/            # FastAPI Core
 │   ├── api/
 │   │   ├── routes/            # REST & WebSocket endpoints
 │   │   └── dependencies.py    # Auth & DB injection
@@ -148,7 +148,7 @@ aether-os/
 │   ├── retrieval/             # Hybrid search & Reranking
 │   ├── evaluation/            # Ragas / DeepEval
 │   └── models/                # SQLAlchemy schemas
-├── aether-workers/            # Celery / Kafka consumers
+├── axiom-workers/            # Celery / Kafka consumers
 ├── infrastructure/            # K8s, Terraform, Docker
 │   ├── docker-compose.yml
 │   ├── k8s/
@@ -202,11 +202,11 @@ CREATE TABLE retrieval_traces (
 version: '3.8'
 services:
   api:
-    build: ./aether-backend
+    build: ./axiom-backend
     ports: ["8000:8000"]
     depends_on: [postgres, redis, qdrant]
   worker:
-    build: ./aether-workers
+    build: ./axiom-workers
     command: celery -A core.tasks worker --loglevel=info
   qdrant:
     image: qdrant/qdrant:latest
@@ -248,7 +248,7 @@ services:
 ## 29. README.md (Preview)
 
 ```markdown
-# AetherOS 🌌
+# Axiom Platform 🌌
 
 The Autonomous Enterprise RAG Operating System. 
 
@@ -273,7 +273,7 @@ EMBEDDING_MODEL=text-embedding-3-large
 RERANKER_MODEL=cohere-rerank-v3
 
 # Infrastructure
-DATABASE_URL=postgresql+asyncpg://user:pass@localhost/aether
+DATABASE_URL=postgresql+asyncpg://user:pass@localhost/axiom
 QDRANT_URL=http://localhost:6333
 REDIS_URL=redis://localhost:6379
 
@@ -314,7 +314,7 @@ async def execute_hybrid_retrieval(state: AgentState) -> AgentState:
 ## 32. Enterprise Sales Strategy
 
 *   **Target:** CDOs, CTOs, and VP of AI at Fortune 500s.
-*   **Value Prop:** "Stop building toy chatbots. AetherOS gives you the AI infrastructure of OpenAI, deployed securely in your VPC, with guaranteed zero-hallucination guardrails and absolute data sovereignty."
+*   **Value Prop:** "Stop building toy chatbots. Axiom Platform gives you the AI infrastructure of OpenAI, deployed securely in your VPC, with guaranteed zero-hallucination guardrails and absolute data sovereignty."
 *   **GTM:** Land and expand. Start with internal technical documentation search, expand to automated customer support, then core product integration.
 *   **Pricing:** Platform licensing + volume-based compute/ingestion fees.
 

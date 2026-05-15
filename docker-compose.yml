@@ -9,7 +9,7 @@ services:
     volumes:
       - qdrant_data:/qdrant/storage
     networks:
-      - aether_network
+      - axiom_network
 
   redis:
     image: redis:alpine
@@ -18,20 +18,20 @@ services:
     volumes:
       - redis_data:/data
     networks:
-      - aether_network
+      - axiom_network
 
   postgres:
     image: postgres:15
     environment:
-      POSTGRES_USER: aether
-      POSTGRES_PASSWORD: aether_password
-      POSTGRES_DB: aether_db
+      POSTGRES_USER: axiom
+      POSTGRES_PASSWORD: axiom_password
+      POSTGRES_DB: axiom_db
     ports:
       - "5432:5432"
     volumes:
       - postgres_data:/var/lib/postgresql/data
     networks:
-      - aether_network
+      - axiom_network
 
 volumes:
   qdrant_data:
@@ -39,5 +39,5 @@ volumes:
   postgres_data:
 
 networks:
-  aether_network:
+  axiom_network:
     driver: bridge
